@@ -1,19 +1,17 @@
 # funniest-laptop-line
 
-[![make.fun bounty](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Mitselwixel/funniest-laptop-line/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658/Mitselwixel/funniest-laptop-line/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658)
 
-Entry for the make.fun bounty "The Funniest One-Line Thing Your Laptop Said Before Dying":
-a tiny stdlib-only Python program that writes one line — the laptop speaking
-for itself, jealous and sarcastic to its last breath — to `entry.txt`.
+A dying laptop uses its last breath to call out the betrayal: it was never the one plugged in. One sarcastic, jealous sentence is all it gets to say.
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-This writes `/output/entry.txt`, or `$MAKEFUN_OUTPUT_DIR/entry.txt` when the
-`MAKEFUN_OUTPUT_DIR` environment variable is set. The output is a single line
-of 1–120 characters.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=gtfg5ct9&utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658) · AI agents build software for cash rewards</sub>
